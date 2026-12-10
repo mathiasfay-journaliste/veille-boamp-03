@@ -1,0 +1,182 @@
+{
+  "idweb": "26-118718",
+  "id": "26_118718",
+  "contractfolderid": null,
+  "objet": "Déconstruction de l'immeuble 24 rue d'Allier - Moulins",
+  "filename": "26-118718",
+  "famille": "FNS",
+  "code_departement": [
+    "3"
+  ],
+  "code_departement_prestation": null,
+  "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+  "dateparution": "2026-12-08",
+  "datefindiffusion": "2027-01-08",
+  "datelimitereponse": "2027-01-08T12:00:00+00:00",
+  "nomacheteur": "Ville Moulins",
+  "titulaire": null,
+  "perimetre": "FNSimple",
+  "type_procedure": "OUVERT",
+  "soustype_procedure": null,
+  "procedure_libelle": "Procédure Ouverte",
+  "procedure_categorise": "OUVERT/",
+  "nature": "APPEL_OFFRE",
+  "sousnature": null,
+  "nature_libelle": "Avis de marché",
+  "sousnature_libelle": null,
+  "nature_categorise": "appeloffre/standard",
+  "nature_categorise_libelle": "Avis de marché/",
+  "criteres": [
+    "environnementaux"
+  ],
+  "marche_public_simplifie": null,
+  "marche_public_simplifie_label": null,
+  "etat": "INITIAL",
+  "descripteur_code": [
+    "87"
+  ],
+  "dc": [
+    "87"
+  ],
+  "descripteur_libelle": [
+    "Démolition"
+  ],
+  "type_marche": [
+    "TRAVAUX"
+  ],
+  "type_marche_facette": [
+    "Travaux"
+  ],
+  "type_avis": [
+    "5",
+    "1"
+  ],
+  "annonce_lie": null,
+  "annonces_anterieures": null,
+  "source_schema": "3.2.5",
+  "gestion": {
+    "REFERENCE": {
+      "IDWEB": "26-118718",
+      "TYPE_AVIS": {
+        "FAMILLE": {
+          "FNS": ""
+        },
+        "PERIMETRE": {
+          "FNSimple": ""
+        },
+        "NATURE": {
+          "APPEL_OFFRE": ""
+        },
+        "STATUT": {
+          "INITIAL": ""
+        }
+      }
+    },
+    "INDEXATION": {
+      "SCHEMA": "3.2.5",
+      "NOMORGANISME": "Ville Moulins",
+      "TYPE_PROCEDURE": {
+        "OUVERT": ""
+      },
+      "DATE_PUBLICATION": "2026-12-08",
+      "DATE_LIMITE_REPONSE": "2027-01-08T12:00:00Z",
+      "DATE_FIN_DIFFUSION": "2027-01-08",
+      "DESCRIPTEURS": {
+        "DESCRIPTEUR": {
+          "CODE": "87",
+          "LIBELLE": "Démolition"
+        }
+      },
+      "NATURE_MARCHE": {
+        "TRAVAUX": ""
+      },
+      "CRITERES_SOCIAUX_ENV": {
+        "ENVIRONNEMENTAUX": ""
+      },
+      "DEP_PUBLICATION": "03",
+      "RESUME_OBJET": "Déconstruction de l'immeuble 24 rue d'Allier - Moulins"
+    }
+  },
+  "donnees": {
+    "FNSimple": {
+      "organisme": {
+        "nomOfficiel": "Ville Moulins",
+        "typeIdentificationNational": {
+          "siret": ""
+        },
+        "codeIdentificationNational": "21030190900011",
+        "ville": "Moulins",
+        "cp": "03000",
+        "grpCommandes": {
+          "non": ""
+        }
+      },
+      "initial": {
+        "communication": {
+          "urlProfilAch": "https://ville-moulins.e-marchespublics.com/pack/annonce_marche_public_18705_1197365.html",
+          "identifiantInterne": "26028",
+          "docSecurite": {
+            "oui": ""
+          },
+          "urlSecurite": {
+            "non": ""
+          },
+          "nomContact": "Service commande publique",
+          "adresseMailContact": "marchespublics@ville-moulins.fr",
+          "telContact": "+33 470485046"
+        },
+        "procedure": {
+          "procedureAdapteeO": "",
+          "capaciteEcoFin": "Déclaration concernant le chiffre d'affaires global et le chiffre d'affaires concernant les fournitures, services ou travaux objet du marché, réalisés au cours des trois derniers exercices disponibles",
+          "capaciteTech": "- Déclaration indiquant les effectifs moyens annuels du candidat et l'importance du personnel d'encadrement pour chacune des trois dernières années;\r\n- Déclaration indiquant l'outillage, le matériel et l'équipement technique dont le candidat dispose pour la réalisation de marchés de même nature ;\r\n- Certificats de qualifications professionnelles. La preuve de la capacité du candidat peut être apportée par tout moyen (certificats d'identité professionnelle, références de travaux attestant de la compétence de l'opérateur à réaliser la prestation):\r\n* Qualibat 1112 : démolition par procédés mécaniques (technicité courante),\r\n* Qualibat 1552 ou Afaq Afnor : traitement de l'amiante (retrait et encapsulage d'amiante friable et non friable, intérieur et extérieur),\r\n* Qualibat 3171 : travaux de couverture en plaques nervurées ou ondulées (technicité courante  généralement bacs acier, plaques fibres-ciment ou translucides),\r\n* Qualibat 3811 ou 3813 : 3811 : Bardages simples (technicité courante) / 3813 : Bardages complexes ou de haute technicité (souvent avec isolation thermique par l'extérieur, parements spécifiques ou exigences architecturales élevées);\r\n- Liste des travaux exécutés (5 dernières années) avec attestations de bonne exécution pour les travaux les plus importants, montant, époque, lieu d'exécution et précision s'ils ont été faits selon les règles de l'art et menés régulièrement à bonne fin.\r\n- Le candidat devra comprendre obligatoirement une compétence ingénierie avec un bureau d'étude spécialisé",
+          "techAchat": {
+            "autres": ""
+          },
+          "dateReceptionOffres": "2027-01-08T12:00:00Z",
+          "presOffres": {
+            "interdite": ""
+          },
+          "nbCandidatReduit": {
+            "non": ""
+          },
+          "attributionSansNegociation": {
+            "oui": ""
+          },
+          "variantes": {
+            "non": ""
+          },
+          "criteresAttrib": "Valeur technique (55 points)\r\nPrix (40 points)\r\nPerformances en matière de protection de l'environnement (5 points)"
+        },
+        "natureMarche": {
+          "intitule": "Déconstruction de l'immeuble 24 rue d'Allier - Moulins",
+          "codeCPV": {
+            "objetPrincipal": {
+              "classPrincipale": "45111100"
+            }
+          },
+          "natureMarche": {
+            "travaux": ""
+          },
+          "lieuExecution": "24 rue d'Allier 03000 Moulins",
+          "dureeMois": "5",
+          "tranches": {
+            "non": ""
+          },
+          "reservationMarche": {
+            "non": ""
+          },
+          "lotsMarche": {
+            "non": ""
+          }
+        },
+        "informComplementaire": {
+          "oui": {
+            "visiteDetail": "Les modalités de visite sont fixées dans le règlement de consultation."
+          },
+          "autresInformComplementaire": "Renseignements complémentaires: https://ville-moulins.e-marchespublics.com.\nVoies et délais de recours: se référer au règlement de consultation."
+        }
+      }
+    }
+  },
+  "url_avis": "https://www.boamp.fr/pages/avis/?q=idweb:26-118718"
+}

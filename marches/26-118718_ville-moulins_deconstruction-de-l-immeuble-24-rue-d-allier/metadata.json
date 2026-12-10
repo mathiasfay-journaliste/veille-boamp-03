@@ -1,0 +1,56 @@
+{
+  "idweb": "26-118718",
+  "objet": "Déconstruction de l'immeuble 24 rue d'Allier - Moulins",
+  "acheteur": {
+    "nom": "Ville Moulins",
+    "siret": "21030190900011",
+    "ville": "Moulins",
+    "code_postal": "03000",
+    "contact_nom": "Service commande publique",
+    "contact_email": "marchespublics@ville-moulins.fr",
+    "contact_tel": "+33 470485046"
+  },
+  "famille": "FNS",
+  "famille_libelle": "Marchés entre 90 k€ et seuils européens",
+  "nature": "APPEL_OFFRE",
+  "nature_libelle": "Avis de marché",
+  "procedure": "Procédure Ouverte",
+  "type_marche": [
+    "TRAVAUX"
+  ],
+  "descripteurs": [
+    "Démolition"
+  ],
+  "departements": [
+    "3"
+  ],
+  "date_parution": "2026-12-08",
+  "date_fin_diffusion": "2027-01-08",
+  "date_limite_reponse": "2027-01-08T12:00:00+00:00",
+  "url_avis_boamp": "https://www.boamp.fr/pages/avis/?q=idweb:26-118718",
+  "url_profil_acheteur": "https://ville-moulins.e-marchespublics.com/pack/annonce_marche_public_18705_1197365.html",
+  "identifiant_interne": "26028",
+  "cpv_principal": "45111100",
+  "lieu_execution": "24 rue d'Allier 03000 Moulins",
+  "duree_mois": "5",
+  "allotissement": false,
+  "tranches": false,
+  "variantes": false,
+  "visite_site": "Les modalités de visite sont fixées dans le règlement de consultation.",
+  "criteres_attribution": "Valeur technique (55 points)\r\nPrix (40 points)\r\nPerformances en matière de protection de l'environnement (5 points)",
+  "capacite_eco_fin": "Déclaration concernant le chiffre d'affaires global et le chiffre d'affaires concernant les fournitures, services ou travaux objet du marché, réalisés au cours des trois derniers exercices disponibles",
+  "capacite_tech": "- Déclaration indiquant les effectifs moyens annuels du candidat et l'importance du personnel d'encadrement pour chacune des trois dernières années;\r\n- Déclaration indiquant l'outillage, le matériel et l'équipement technique dont le candidat dispose pour la réalisation de marchés de même nature ;\r\n- Certificats de qualifications professionnelles. La preuve de la capacité du candidat peut être apportée par tout moyen (certificats d'identité professionnelle, références de travaux attestant de la compétence de l'opérateur à réaliser la prestation):\r\n* Qualibat 1112 : démolition par procédés mécaniques (technicité courante),\r\n* Qualibat 1552 ou Afaq Afnor : traitement de l'amiante (retrait et encapsulage d'amiante friable et non friable, intérieur et extérieur),\r\n* Qualibat 3171 : travaux de couverture en plaques nervurées ou ondulées (technicité courante  généralement bacs acier, plaques fibres-ciment ou translucides),\r\n* Qualibat 3811 ou 3813 : 3811 : Bardages simples (technicité courante) / 3813 : Bardages complexes ou de haute technicité (souvent avec isolation thermique par l'extérieur, parements spécifiques ou exigences architecturales élevées);\r\n- Liste des travaux exécutés (5 dernières années) avec attestations de bonne exécution pour les travaux les plus importants, montant, époque, lieu d'exécution et précision s'ils ont été faits selon les règles de l'art et menés régulièrement à bonne fin.\r\n- Le candidat devra comprendre obligatoirement une compétence ingénierie avec un bureau d'étude spécialisé",
+  "infos_complementaires": "Renseignements complémentaires: https://ville-moulins.e-marchespublics.com.\nVoies et délais de recours: se référer au règlement de consultation.",
+  "titulaire": null,
+  "annonces_liees": null,
+  "schema": "3.2.5",
+  "_gestion_present": true,
+  "documents_locaux": [
+    {
+      "fichier": "reglement-de-consultation.pdf",
+      "type": "Règlement de Consultation (RC)",
+      "source": "https://ville-moulins.e-marchespublics.com/pack/annonce_marche_public_18705_1197365.html",
+      "taille_octets": "288229"
+    }
+  ]
+}
